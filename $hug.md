@@ -16,6 +16,9 @@ Initially Yukari checks whether user is non-guest.
     *   0 - 2: rounded to integer
     *   3: everything 3 and above
 
+If <= 0, return result #1
+If 4, return result 3
+If 1-3, 
 random tier 0 or less results in results #1.  
 1 - 3 gives results #2  
 4 : result #3  
