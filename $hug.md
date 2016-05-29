@@ -16,8 +16,8 @@ Initially Yukari checks whether user is non-guest.
 If `q` =< 0, return result #1  
 If `q` >= 4, return result #3  
 if `q` < 4 and q > 0:  
-  1. >replace `timer_tier` or `add_tier` randomly.  
-  2. >take the product of above, which is the image level.  
+  1. >replace `timer_tier` or `add_tier` randomly with randomTier.  
+  2. >take the product of above, which is the image level.  [1-9]
   3. >choose random image from the image level pool.  
 
 
